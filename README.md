@@ -10,8 +10,6 @@
   <img src="./static/wikibonsai.svg" width="35%" height="35%"/>
 </p>
 
-> ⚠️ Please remember to backup all data and use version control.
-
 WikiBonsai extends markdown with `[[wiki]]` syntaxes, semantic trees, structured attributes, and graph visualizations. These mechanics build a structured knowledge layer in plain text. The same conventions that help people organize what they know also give AI agents a way to read, write, and reason over that knowledge.
 
 Plain text is our common ground.
