@@ -14,6 +14,19 @@ WikiBonsai extends markdown with `[[wiki]]` syntaxes, semantic trees, structured
 
 Plain text is our common ground.
 
+## This Fork: WikiBonsai on Phext
+
+This repository is a fork of [WikiBonsai](https://github.com/wikibonsai/wikibonsai) that rebuilds its mechanics on the [phext](https://phext.io) substrate: the garden is one phext, each note a scroll at a 9D coordinate, wikirefs as coordinate references, the semantic tree as a manifest scroll naming addresses, and the caudex as a derived scroll. See [PHEXT.md](PHEXT.md) for the mapping and [PATCHES.md](PATCHES.md) for the fork record. The upstream text below is unchanged.
+
+Tooling (Python 3, standard library only) lives in [phext/](phext/):
+
+```
+python3 phext/tools/convert.py to-phext <garden-dir> garden.phext
+python3 phext/tools/convert.py to-markdown garden.phext <out-dir>
+python3 phext/tools/tend.py check garden.phext
+python3 -m unittest discover -s phext/tests
+```
+
 ## Quick Start
 
 You can get started immediately with the [vscode extension][wibomd-vscode-tendr], the [CLI tool][wibomd-tendr-cli], or the [agent skill][wibomd-repo-tendr-skill].
